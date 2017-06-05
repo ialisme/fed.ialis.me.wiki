@@ -8,8 +8,12 @@ List of people working on/who proposed to work on translations.
 
 * [@Melezh@soc.ialis.me](https://soc.ialis.me/@Melezh)
 
+## es
+
+* [@anton@social.targaryen.house](https://social.targaryen.house/@anton)
+
 ## ??
 
 * [@8zu@social.targaryen.house](https://social.targaryen.house/@8zu)
-* [@anton@social.targaryen.house](https://social.targaryen.house/@anton)
+
 
